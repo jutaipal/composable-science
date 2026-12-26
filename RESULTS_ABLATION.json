@@ -1,0 +1,30 @@
+{
+  "0_pfm_prose": {
+    "dbd_rmse": 1.1192,
+    "fl_split_rmse": 2.1898
+  },
+  "1_raw_uncalibrated_pool": {
+    "dbd_rmse": 0.7033,
+    "fl_split_rmse": 1.4305
+  },
+  "2_raw_plus_physical_anchors": {
+    "dbd_rmse": 1.5718,
+    "fl_split_rmse": 2.4814
+  },
+  "3_plus_invalidation_dag": {
+    "dbd_rmse": 0.5009,
+    "fl_split_rmse": 1.4013
+  },
+  "4_plus_h_split_branching": {
+    "dbd_rmse": 0.2025,
+    "fl_split_rmse": 0.0725
+  },
+  "5_plus_identity_hash_dep_weight": {
+    "dbd_rmse": 0.1631,
+    "fl_split_rmse": 0.0725
+  },
+  "6_adversarial_no_manual_qc_edge": {
+    "dbd_rmse": 0.1631,
+    "fl_split_rmse": 0.0725
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "exp1_references_and_multilab": {
+    "reference_plan": {
+      "primary_bytes": 524288000,
+      "n_deps": 14,
+      "k_fetch_star": 2,
+      "n_inlined": 12,
+      "inlined_names": [
+        "reagent_lot_spec",
+        "primer_barcodes",
+        "anchor_panel_def",
+        "wetlab_protocol_md",
+        "preregistration_schema",
+        "matched_null_script",
+        "qc_audit_notebook",
+        "calibration_fit_code",
+        "lean_proof_manifest",
+        "prior_pfm_summary",
+        "control_kmer_table",
+        "trained_baseline_ckpt"
+      ],
+      "fetched_names": [
+        "ref_genome_hg38",
+        "upstream_raw_fastq"
+      ],
+      "inlined_bytes": 32131072,
+      "overhead_pct": 6.128515625,
+      "identity_refs_retained": 14,
+      "identity_refs_bytes": 448,
+      "cost_optimal": 3.42131072,
+      "cost_all_fetch": 121.90000000000002,
+      "cost_all_inline": 86.22065664,
+      "survival_optimal": 0.98505,
+      "survival_all_fetch": 0.49338580261426745,
+      "survival_all_inline": 1.0
+    },
+    "multilab_allocation": {
+      "w_lab_star": 2236.06797749979,
+      "M_star_continuous": 19.143860530060206,
+      "B_star_continuous": 42806.973496989776,
+      "mse_continuous": 0.002182885438199983,
+      "M_star_integer": 19.0,
+      "mse_integer": 0.002185263157894737,
+      "mse_single_lab": 0.04000421052631579,
+      "improvement_vs_single_lab": 18.30635838150289
+    }
+  },
+  "exp2_l2a_selex_30seeds": {
+    "Arch0_Prose_PFM": {
+      "dbd_rmse": 1.1192,
+      "spearman": 0.8275,
+      "fl_split_rmse": 2.1898,
+      "taint_dropped_pct": 0.0,
+      "shared_lib_detected_pct": 0.0,
+      "split_detected_pct": 0.0
+    },
+    "Arch1_Raw_Data_API_Uncalibrated": {
+      "dbd_rmse": 0.7033,
+      "spearman": 0.9623,
+      "fl_split_rmse": 1.4305,
+      "taint_dropped_pct": 0.0,
+      "shared_lib_detected_pct": 0.0,
+      "split_detected_pct": 0.0
+    },
+    "Arch2_SelfContained_SKO": {
+      "dbd_rmse": 0.1631,
+      "spearman": 0.9955,
+      "fl_split_rmse": 0.0725,
+      "taint_dropped_pct": 100.0,
+      "shared_lib_detected_pct": 100.0,
+      "split_detected_pct": 100.0
+    },
+    "Arch3_Structured_Claim_Graph": {
+      "dbd_rmse": 0.8567,
+      "spearman": 0.9377,
+      "fl_split_rmse": 1.1188,
+      "taint_dropped_pct": 100.0,
+      "shared_lib_detected_pct": 0.0,
+      "split_detected_pct": 100.0
+    },
+    "Arch4_Shared_Living_Model": {
+      "dbd_rmse": 0.5009,
+      "spearman": 0.9681,
+      "fl_split_rmse": 1.4013,
+      "taint_dropped_pct": 100.0,
+      "shared_lib_detected_pct": 0.0,
+      "split_detected_pct": 0.0
+    }
+  },
+  "exp3_l2b_dms_and_f12": {
+    "dms_naive_uncalibrated_rmse": 1.9408,
+    "dms_anchor_calibrated_sko_rmse": 0.3223,
+    "dms_additive_singles_only_epistasis_rmse": 0.9979,
+    "f23_low_depth_miscalled_neutral_naive_pct": 80.9,
+    "f23_low_depth_miscalled_neutral_sko_pct": 0.0,
+    "f12_critical_p_neg_star": 0.0937,
+    "f12_false_canonization_pct": {
+      "p_neg=0.02": 74.6,
+      "p_neg=0.09": 25.0,
+      "p_neg=0.25": 0.4,
+      "p_neg=1.00": 0.0
+    }
+  },
+  "exp4_audience_of_one_B8": {
+    "broadcast": {
+      "biophys": 24.55,
+      "clinician": 40.89,
+      "planner": 18.45,
+      "total": 83.88
+    },
+    "sycophantic": {
+      "biophys": 41.29,
+      "clinician": 79.51,
+      "planner": 30.39,
+      "total": 151.19
+    },
+    "anti_sycophantic": {
+      "biophys": 8.3,
+      "clinician": 1.81,
+      "planner": 3.21,
+      "total": 13.32
+    }
+  }
+}
