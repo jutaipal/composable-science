@@ -1,0 +1,222 @@
+{
+  "exp1_reference_and_replication": {
+    "exp1a_optimal_k_fetch": 2,
+    "exp1a_fetch_names": [
+      "ref_genome_hg38",
+      "upstream_raw_fastq"
+    ],
+    "exp1a_inlined_count": 12,
+    "exp1a_opt_total_cost": 3.1068,
+    "exp1a_opt_overhead_pct": 6.1369,
+    "exp1a_opt_survival_prob": 0.985,
+    "exp1a_all_ref_cost": 126.3,
+    "exp1a_all_ref_survival_prob": 0.4123,
+    "exp1a_all_inline_cost": 81.3068,
+    "exp1a_sweep": [
+      {
+        "k_fetch": 0,
+        "total_cost": 81.3068,
+        "overhead_pct": 1626.1369,
+        "survival_prob": 1.0
+      },
+      {
+        "k_fetch": 1,
+        "total_cost": 33.1068,
+        "overhead_pct": 626.1369,
+        "survival_prob": 0.99
+      },
+      {
+        "k_fetch": 2,
+        "total_cost": 3.1068,
+        "overhead_pct": 6.1369,
+        "survival_prob": 0.985
+      },
+      {
+        "k_fetch": 3,
+        "total_cost": 11.8568,
+        "overhead_pct": 1.1369,
+        "survival_prob": 0.9259
+      },
+      {
+        "k_fetch": 4,
+        "total_cost": 18.3168,
+        "overhead_pct": 0.3369,
+        "survival_prob": 0.8889
+      },
+      {
+        "k_fetch": 5,
+        "total_cost": 26.3018,
+        "overhead_pct": 0.0369,
+        "survival_prob": 0.8445
+      },
+      {
+        "k_fetch": 6,
+        "total_cost": 45.3012,
+        "overhead_pct": 0.0249,
+        "survival_prob": 0.7178
+      },
+      {
+        "k_fetch": 7,
+        "total_cost": 60.3008,
+        "overhead_pct": 0.0159,
+        "survival_prob": 0.646
+      },
+      {
+        "k_fetch": 8,
+        "total_cost": 78.3005,
+        "overhead_pct": 0.0109,
+        "survival_prob": 0.5685
+      },
+      {
+        "k_fetch": 9,
+        "total_cost": 91.8004,
+        "overhead_pct": 0.0073,
+        "survival_prob": 0.5116
+      },
+      {
+        "k_fetch": 10,
+        "total_cost": 103.8002,
+        "overhead_pct": 0.0049,
+        "survival_prob": 0.4707
+      },
+      {
+        "k_fetch": 11,
+        "total_cost": 113.8001,
+        "overhead_pct": 0.0029,
+        "survival_prob": 0.4472
+      },
+      {
+        "k_fetch": 12,
+        "total_cost": 117.8001,
+        "overhead_pct": 0.0013,
+        "survival_prob": 0.4338
+      },
+      {
+        "k_fetch": 13,
+        "total_cost": 121.8,
+        "overhead_pct": 0.0005,
+        "survival_prob": 0.4251
+      },
+      {
+        "k_fetch": 14,
+        "total_cost": 126.3,
+        "overhead_pct": 0.0001,
+        "survival_prob": 0.4123
+      }
+    ],
+    "exp1b_w_star_closed": 2236.07,
+    "exp1b_M_star_closed": 19.144,
+    "exp1b_M_star_grid_int": 19,
+    "exp1b_mse_optimal": 0.002185,
+    "exp1b_mse_single_lab": 0.040004,
+    "exp1b_mse_reduction_factor": 18.31
+  },
+  "exp2_l2a_selex_5_architectures": {
+    "Arch0_Prose_PFM": {
+      "dbd_rmse": 0.9022,
+      "dbd_spearman": 0.7759,
+      "fl_split_rmse": 2.087,
+      "taint_eliminated": 0.0,
+      "shared_lib_detected": 0.0,
+      "context_split_detected": 0.0
+    },
+    "Arch1_RawData_API": {
+      "dbd_rmse": 1.4949,
+      "dbd_spearman": 0.9552,
+      "fl_split_rmse": 1.0051,
+      "taint_eliminated": 0.0,
+      "shared_lib_detected": 0.0,
+      "context_split_detected": 0.0
+    },
+    "Arch2_SKO": {
+      "dbd_rmse": 0.0935,
+      "dbd_spearman": 0.9798,
+      "fl_split_rmse": 0.1296,
+      "taint_eliminated": 1.0,
+      "shared_lib_detected": 1.0,
+      "context_split_detected": 1.0
+    },
+    "Arch3_ClaimGraph": {
+      "dbd_rmse": 0.5214,
+      "dbd_spearman": 0.515,
+      "fl_split_rmse": 0.7949,
+      "taint_eliminated": 1.0,
+      "shared_lib_detected": 0.0,
+      "context_split_detected": 1.0
+    },
+    "Arch4_LivingModel": {
+      "dbd_rmse": 0.1665,
+      "dbd_spearman": 0.962,
+      "fl_split_rmse": 1.6345,
+      "taint_eliminated": 1.0,
+      "shared_lib_detected": 0.0,
+      "context_split_detected": 0.0
+    }
+  },
+  "exp3_l2b_dms_and_selection": {
+    "exp3a_uncalibrated_naive_merge_rmse": 2.2325,
+    "exp3a_anchor_calibrated_sko_merge_rmse": 0.3353,
+    "exp3a_additive_singles_only_rmse": 0.9761,
+    "exp3a_sko_joint_epistasis_rmse": 0.3353,
+    "exp3a_dropout_false_neutral_rate_naive": 0.744,
+    "exp3a_dropout_false_neutral_rate_sko": 0.0,
+    "exp3b_critical_p_neg_threshold": 0.0937,
+    "exp3b_selection_curve": [
+      {
+        "p_neg": 0.02,
+        "expected_false_drift": 0.109,
+        "false_canonization_rate": 0.9025
+      },
+      {
+        "p_neg": 0.05,
+        "expected_false_drift": 0.0646,
+        "false_canonization_rate": 0.7125
+      },
+      {
+        "p_neg": 0.09,
+        "expected_false_drift": 0.0054,
+        "false_canonization_rate": 0.495
+      },
+      {
+        "p_neg": 0.15,
+        "expected_false_drift": -0.0834,
+        "false_canonization_rate": 0.185
+      },
+      {
+        "p_neg": 0.3,
+        "expected_false_drift": -0.3054,
+        "false_canonization_rate": 0.065
+      },
+      {
+        "p_neg": 0.6,
+        "expected_false_drift": -0.7495,
+        "false_canonization_rate": 0.015
+      },
+      {
+        "p_neg": 1.0,
+        "expected_false_drift": -1.3416,
+        "false_canonization_rate": 0.01
+      }
+    ]
+  },
+  "exp4_audience_of_one_vs_broadcast": {
+    "broadcast": {
+      "biophysicist_loss": 52.411,
+      "clinician_loss": 112.0,
+      "planner_loss": 38.968,
+      "total_loss": 203.379
+    },
+    "sycophantic": {
+      "biophysicist_loss": 89.31,
+      "clinician_loss": 152.0,
+      "planner_loss": 36.106,
+      "total_loss": 277.416
+    },
+    "residual": {
+      "biophysicist_loss": 28.609,
+      "clinician_loss": 72.0,
+      "planner_loss": 11.285,
+      "total_loss": 111.894
+    }
+  }
+}
